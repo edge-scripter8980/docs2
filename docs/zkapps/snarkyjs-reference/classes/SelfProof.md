@@ -1,3 +1,5 @@
+[SnarkyJS](../README.md) / [Exports](../modules.md) / SelfProof
+
 # Class: SelfProof<PublicInput, PublicOutput\>
 
 ## Type parameters
@@ -9,7 +11,7 @@
 
 ## Hierarchy
 
-- [`Proof`](Proof.md)<`PublicInput`, `PublicOutput`\>
+- [`Proof`](Proof-1.md)<`PublicInput`, `PublicOutput`\>
 
   ↳ **`SelfProof`**
 
@@ -62,11 +64,11 @@
 
 #### Inherited from
 
-[Proof](Proof.md).[constructor](Proof.md#constructor)
+[Proof](Proof-1.md).[constructor](Proof-1.md#constructor)
 
 #### Defined in
 
-[lib/proof_system.ts:139](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/lib/proof_system.ts#L139)
+[lib/proof_system.ts:118](https://github.com/o1-labs/snarkyjs/blob/5a945ad8/src/lib/proof_system.ts#L118)
 
 ## Properties
 
@@ -76,11 +78,11 @@
 
 #### Inherited from
 
-[Proof](Proof.md).[maxProofsVerified](Proof.md#maxproofsverified)
+[Proof](Proof-1.md).[maxProofsVerified](Proof-1.md#maxproofsverified)
 
 #### Defined in
 
-[lib/proof_system.ts:97](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/lib/proof_system.ts#L97)
+[lib/proof_system.ts:76](https://github.com/o1-labs/snarkyjs/blob/5a945ad8/src/lib/proof_system.ts#L76)
 
 ___
 
@@ -90,11 +92,11 @@ ___
 
 #### Inherited from
 
-[Proof](Proof.md).[proof](Proof.md#proof)
+[Proof](Proof-1.md).[proof](Proof-1.md#proof)
 
 #### Defined in
 
-[lib/proof_system.ts:96](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/lib/proof_system.ts#L96)
+[lib/proof_system.ts:75](https://github.com/o1-labs/snarkyjs/blob/5a945ad8/src/lib/proof_system.ts#L75)
 
 ___
 
@@ -104,11 +106,11 @@ ___
 
 #### Inherited from
 
-[Proof](Proof.md).[publicInput](Proof.md#publicinput)
+[Proof](Proof-1.md).[publicInput](Proof-1.md#publicinput)
 
 #### Defined in
 
-[lib/proof_system.ts:94](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/lib/proof_system.ts#L94)
+[lib/proof_system.ts:73](https://github.com/o1-labs/snarkyjs/blob/5a945ad8/src/lib/proof_system.ts#L73)
 
 ___
 
@@ -118,11 +120,11 @@ ___
 
 #### Inherited from
 
-[Proof](Proof.md).[publicOutput](Proof.md#publicoutput)
+[Proof](Proof-1.md).[publicOutput](Proof-1.md#publicoutput)
 
 #### Defined in
 
-[lib/proof_system.ts:95](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/lib/proof_system.ts#L95)
+[lib/proof_system.ts:74](https://github.com/o1-labs/snarkyjs/blob/5a945ad8/src/lib/proof_system.ts#L74)
 
 ___
 
@@ -132,39 +134,39 @@ ___
 
 #### Inherited from
 
-[Proof](Proof.md).[shouldVerify](Proof.md#shouldverify)
+[Proof](Proof-1.md).[shouldVerify](Proof-1.md#shouldverify)
 
 #### Defined in
 
-[lib/proof_system.ts:98](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/lib/proof_system.ts#L98)
+[lib/proof_system.ts:77](https://github.com/o1-labs/snarkyjs/blob/5a945ad8/src/lib/proof_system.ts#L77)
 
 ___
 
 ### publicInputType
 
-▪ `Static` **publicInputType**: [`FlexibleProvablePure`](../README.md#flexibleprovablepure)<`any`\>
+▪ `Static` **publicInputType**: [`FlexibleProvablePure`](../modules.md#flexibleprovablepure)<`any`\>
 
 #### Inherited from
 
-[Proof](Proof.md).[publicInputType](Proof.md#publicinputtype)
+[Proof](Proof-1.md).[publicInputType](Proof-1.md#publicinputtype)
 
 #### Defined in
 
-[lib/proof_system.ts:86](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/lib/proof_system.ts#L86)
+[lib/proof_system.ts:65](https://github.com/o1-labs/snarkyjs/blob/5a945ad8/src/lib/proof_system.ts#L65)
 
 ___
 
 ### publicOutputType
 
-▪ `Static` **publicOutputType**: [`FlexibleProvablePure`](../README.md#flexibleprovablepure)<`any`\>
+▪ `Static` **publicOutputType**: [`FlexibleProvablePure`](../modules.md#flexibleprovablepure)<`any`\>
 
 #### Inherited from
 
-[Proof](Proof.md).[publicOutputType](Proof.md#publicoutputtype)
+[Proof](Proof-1.md).[publicOutputType](Proof-1.md#publicoutputtype)
 
 #### Defined in
 
-[lib/proof_system.ts:87](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/lib/proof_system.ts#L87)
+[lib/proof_system.ts:66](https://github.com/o1-labs/snarkyjs/blob/5a945ad8/src/lib/proof_system.ts#L66)
 
 ___
 
@@ -186,29 +188,29 @@ ___
 
 #### Inherited from
 
-[Proof](Proof.md).[tag](Proof.md#tag)
+[Proof](Proof-1.md).[tag](Proof-1.md#tag)
 
 #### Defined in
 
-[lib/proof_system.ts:88](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/lib/proof_system.ts#L88)
+[lib/proof_system.ts:67](https://github.com/o1-labs/snarkyjs/blob/5a945ad8/src/lib/proof_system.ts#L67)
 
 ## Methods
 
 ### toJSON
 
-▸ **toJSON**(): [`JsonProof`](../README.md#jsonproof)
+▸ **toJSON**(): [`JsonProof`](../modules.md#jsonproof)
 
 #### Returns
 
-[`JsonProof`](../README.md#jsonproof)
+[`JsonProof`](../modules.md#jsonproof)
 
 #### Inherited from
 
-[Proof](Proof.md).[toJSON](Proof.md#tojson)
+[Proof](Proof-1.md).[toJSON](Proof-1.md#tojson)
 
 #### Defined in
 
-[lib/proof_system.ts:106](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/lib/proof_system.ts#L106)
+[lib/proof_system.ts:85](https://github.com/o1-labs/snarkyjs/blob/5a945ad8/src/lib/proof_system.ts#L85)
 
 ___
 
@@ -222,11 +224,11 @@ ___
 
 #### Inherited from
 
-[Proof](Proof.md).[verify](Proof.md#verify)
+[Proof](Proof-1.md).[verify](Proof-1.md#verify)
 
 #### Defined in
 
-[lib/proof_system.ts:100](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/lib/proof_system.ts#L100)
+[lib/proof_system.ts:79](https://github.com/o1-labs/snarkyjs/blob/5a945ad8/src/lib/proof_system.ts#L79)
 
 ___
 
@@ -246,39 +248,39 @@ ___
 
 #### Inherited from
 
-[Proof](Proof.md).[verifyIf](Proof.md#verifyif)
+[Proof](Proof-1.md).[verifyIf](Proof-1.md#verifyif)
 
 #### Defined in
 
-[lib/proof_system.ts:103](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/lib/proof_system.ts#L103)
+[lib/proof_system.ts:82](https://github.com/o1-labs/snarkyjs/blob/5a945ad8/src/lib/proof_system.ts#L82)
 
 ___
 
 ### fromJSON
 
-▸ `Static` **fromJSON**<`S`\>(`this`, `«destructured»`): [`Proof`](Proof.md)<[`InferProvable`](../README.md#inferprovable)<`S`[``"publicInputType"``]\>, [`InferProvable`](../README.md#inferprovable)<`S`[``"publicOutputType"``]\>\>
+▸ `Static` **fromJSON**<`S`\>(`this`, `«destructured»`): [`Proof`](Proof-1.md)<`InferProvable`<`S`[``"publicInputType"``]\>, `InferProvable`<`S`[``"publicOutputType"``]\>\>
 
 #### Type parameters
 
 | Name | Type |
 | :------ | :------ |
-| `S` | extends `Subclass`<typeof [`Proof`](Proof.md)\> |
+| `S` | extends `Subclass`<typeof [`Proof`](Proof-1.md)\> |
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `this` | `S` |
-| `«destructured»` | [`JsonProof`](../README.md#jsonproof) |
+| `«destructured»` | [`JsonProof`](../modules.md#jsonproof) |
 
 #### Returns
 
-[`Proof`](Proof.md)<[`InferProvable`](../README.md#inferprovable)<`S`[``"publicInputType"``]\>, [`InferProvable`](../README.md#inferprovable)<`S`[``"publicOutputType"``]\>\>
+[`Proof`](Proof-1.md)<`InferProvable`<`S`[``"publicInputType"``]\>, `InferProvable`<`S`[``"publicOutputType"``]\>\>
 
 #### Inherited from
 
-[Proof](Proof.md).[fromJSON](Proof.md#fromjson)
+[Proof](Proof-1.md).[fromJSON](Proof-1.md#fromjson)
 
 #### Defined in
 
-[lib/proof_system.ts:115](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/lib/proof_system.ts#L115)
+[lib/proof_system.ts:94](https://github.com/o1-labs/snarkyjs/blob/5a945ad8/src/lib/proof_system.ts#L94)

@@ -1,4 +1,16 @@
+[SnarkyJS](../README.md) / [Modules](../modules.md) / Bool
+
 # Class: Bool
+
+A boolean value. You can use it like this:
+
+```
+const x = new Bool(true);
+```
+
+You can also combine multiple booleans via [[`not`]], [[`and`]], [[`or`]].
+
+Use [[assertEquals]] to enforce the value of a Bool.
 
 ## Table of contents
 
@@ -8,6 +20,7 @@
 
 ### Properties
 
+- [value](Bool.md#value)
 - [Unsafe](Bool.md#unsafe)
 
 ### Methods
@@ -17,6 +30,7 @@
 - [assertFalse](Bool.md#assertfalse)
 - [assertTrue](Bool.md#asserttrue)
 - [equals](Bool.md#equals)
+- [isConstant](Bool.md#isconstant)
 - [not](Bool.md#not)
 - [or](Bool.md#or)
 - [sizeInFields](Bool.md#sizeinfields)
@@ -25,6 +39,8 @@
 - [toFields](Bool.md#tofields)
 - [toJSON](Bool.md#tojson)
 - [toString](Bool.md#tostring)
+- [#isBool](Bool.md##isbool)
+- [#toVar](Bool.md##tovar)
 - [and](Bool.md#and-1)
 - [assertEqual](Bool.md#assertequal)
 - [check](Bool.md#check)
@@ -55,13 +71,23 @@
 
 | Name | Type |
 | :------ | :------ |
-| `x` | `boolean` \| [`Bool`](Bool.md) |
+| `x` | `boolean` \| [`Bool`](Bool.md) \| [`FieldVar`](../modules.md#fieldvar-1) |
 
 #### Defined in
 
-[snarky.d.ts:553](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/snarky.d.ts#L553)
+[lib/bool.ts:31](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L31)
 
 ## Properties
+
+### value
+
+• **value**: [`FieldVar`](../modules.md#fieldvar-1)
+
+#### Defined in
+
+[lib/bool.ts:29](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L29)
+
+___
 
 ### Unsafe
 
@@ -75,7 +101,7 @@
 
 #### Defined in
 
-[snarky.d.ts:643](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/snarky.d.ts#L643)
+[lib/bool.ts:323](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L323)
 
 ## Methods
 
@@ -98,7 +124,7 @@ this [Bool](Bool.md) and `y` are also true.
 
 #### Defined in
 
-[snarky.d.ts:570](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/snarky.d.ts#L570)
+[lib/bool.ts:69](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L69)
 
 ___
 
@@ -121,7 +147,7 @@ Proves that this [Bool](Bool.md) is equal to `y`.
 
 #### Defined in
 
-[snarky.d.ts:583](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/snarky.d.ts#L583)
+[lib/bool.ts:92](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L92)
 
 ___
 
@@ -143,7 +169,7 @@ Proves that this [Bool](Bool.md) is `false`.
 
 #### Defined in
 
-[snarky.d.ts:593](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/snarky.d.ts#L593)
+[lib/bool.ts:123](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L123)
 
 ___
 
@@ -165,7 +191,7 @@ Proves that this [Bool](Bool.md) is `true`.
 
 #### Defined in
 
-[snarky.d.ts:588](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/snarky.d.ts#L588)
+[lib/bool.ts:109](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L109)
 
 ___
 
@@ -187,7 +213,21 @@ Returns true if this [Bool](Bool.md) is equal to `y`.
 
 #### Defined in
 
-[snarky.d.ts:599](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/snarky.d.ts#L599)
+[lib/bool.ts:138](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L138)
+
+___
+
+### isConstant
+
+▸ **isConstant**(): this is Object
+
+#### Returns
+
+this is Object
+
+#### Defined in
+
+[lib/bool.ts:43](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L43)
 
 ___
 
@@ -203,7 +243,7 @@ a new [Bool](Bool.md) that is the negation of this [Bool](Bool.md).
 
 #### Defined in
 
-[snarky.d.ts:563](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/snarky.d.ts#L563)
+[lib/bool.ts:57](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L57)
 
 ___
 
@@ -226,7 +266,7 @@ this [Bool](Bool.md) or `y` is true.
 
 #### Defined in
 
-[snarky.d.ts:577](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/snarky.d.ts#L577)
+[lib/bool.ts:81](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L81)
 
 ___
 
@@ -242,7 +282,7 @@ Returns the size of this type.
 
 #### Defined in
 
-[snarky.d.ts:604](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/snarky.d.ts#L604)
+[lib/bool.ts:148](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L148)
 
 ___
 
@@ -259,7 +299,7 @@ This can only be called on non-witness values.
 
 #### Defined in
 
-[snarky.d.ts:626](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/snarky.d.ts#L626)
+[lib/bool.ts:179](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L179)
 
 ___
 
@@ -275,7 +315,7 @@ Converts a [Bool](Bool.md) to a [Field](Field.md). `false` becomes 0 and `true` 
 
 #### Defined in
 
-[snarky.d.ts:558](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/snarky.d.ts#L558)
+[lib/bool.ts:50](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L50)
 
 ___
 
@@ -291,7 +331,7 @@ Serializes this [Bool](Bool.md) into [Field](Field.md) elements.
 
 #### Defined in
 
-[snarky.d.ts:609](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/snarky.d.ts#L609)
+[lib/bool.ts:155](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L155)
 
 ___
 
@@ -300,7 +340,7 @@ ___
 ▸ **toJSON**(): `boolean`
 
 Serialize the [Bool](Bool.md) to a JSON string.
-This operation does NOT affect the circuit and can't be used to prove anything about the string representation of the Field.
+This operation does _not_ affect the circuit and can't be used to prove anything about the string representation of the Field.
 
 #### Returns
 
@@ -308,7 +348,7 @@ This operation does NOT affect the circuit and can't be used to prove anything a
 
 #### Defined in
 
-[snarky.d.ts:620](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/snarky.d.ts#L620)
+[lib/bool.ts:171](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L171)
 
 ___
 
@@ -317,7 +357,7 @@ ___
 ▸ **toString**(): `string`
 
 Serialize the [Bool](Bool.md) to a string, e.g. for printing.
-This operation does NOT affect the circuit and can't be used to prove anything about the string representation of the Field.
+This operation does _not_ affect the circuit and can't be used to prove anything about the string representation of the Field.
 
 #### Returns
 
@@ -325,7 +365,47 @@ This operation does NOT affect the circuit and can't be used to prove anything a
 
 #### Defined in
 
-[snarky.d.ts:615](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/snarky.d.ts#L615)
+[lib/bool.ts:163](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L163)
+
+___
+
+### #isBool
+
+▸ `Static` `Private` **#isBool**(`x`): x is Bool
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `x` | `boolean` \| [`Bool`](Bool.md) \| [`FieldVar`](../modules.md#fieldvar-1) |
+
+#### Returns
+
+x is Bool
+
+#### Defined in
+
+[lib/bool.ts:343](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L343)
+
+___
+
+### #toVar
+
+▸ `Static` `Private` **#toVar**(`x`): [`FieldVar`](../modules.md#fieldvar-1)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `x` | `boolean` \| [`Bool`](Bool.md) |
+
+#### Returns
+
+[`FieldVar`](../modules.md#fieldvar-1)
+
+#### Defined in
+
+[lib/bool.ts:347](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L347)
 
 ___
 
@@ -348,7 +428,7 @@ Boolean AND operation.
 
 #### Defined in
 
-[snarky.d.ts:661](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/snarky.d.ts#L661)
+[lib/bool.ts:206](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L206)
 
 ___
 
@@ -362,7 +442,7 @@ Asserts if both [Bool](Bool.md) are equal.
 
 | Name | Type |
 | :------ | :------ |
-| `x` | `boolean` \| [`Bool`](Bool.md) |
+| `x` | [`Bool`](Bool.md) |
 | `y` | `boolean` \| [`Bool`](Bool.md) |
 
 #### Returns
@@ -371,7 +451,7 @@ Asserts if both [Bool](Bool.md) are equal.
 
 #### Defined in
 
-[snarky.d.ts:671](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/snarky.d.ts#L671)
+[lib/bool.ts:226](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L226)
 
 ___
 
@@ -391,15 +471,13 @@ ___
 
 #### Defined in
 
-[snarky.d.ts:713](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/snarky.d.ts#L713)
+[lib/bool.ts:319](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L319)
 
 ___
 
 ### count
 
 ▸ `Static` **count**(`x`): [`Field`](Field.md)
-
-Counts all elements of type [Bool](Bool.md).
 
 #### Parameters
 
@@ -413,7 +491,7 @@ Counts all elements of type [Bool](Bool.md).
 
 #### Defined in
 
-[snarky.d.ts:681](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/snarky.d.ts#L681)
+[lib/bool.ts:315](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L315)
 
 ___
 
@@ -436,7 +514,7 @@ Checks two [Bool](Bool.md) for equality.
 
 #### Defined in
 
-[snarky.d.ts:676](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/snarky.d.ts#L676)
+[lib/bool.ts:237](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L237)
 
 ___
 
@@ -456,7 +534,7 @@ ___
 
 #### Defined in
 
-[snarky.d.ts:718](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/snarky.d.ts#L718)
+[lib/bool.ts:299](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L299)
 
 ___
 
@@ -478,22 +556,22 @@ Creates a data structure from an array of serialized [Field](Field.md) elements.
 
 #### Defined in
 
-[snarky.d.ts:700](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/snarky.d.ts#L700)
+[lib/bool.ts:261](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L261)
 
 ___
 
 ### fromJSON
 
-▸ `Static` **fromJSON**(`x`): [`Bool`](Bool.md)
+▸ `Static` **fromJSON**(`b`): [`Bool`](Bool.md)
 
 Deserialize a JSON structure into a [Bool](Bool.md).
-This operation does NOT affect the circuit and can't be used to prove anything about the string representation of the Field.
+This operation does _not_ affect the circuit and can't be used to prove anything about the string representation of the Field.
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `x` | `boolean` |
+| `b` | `boolean` |
 
 #### Returns
 
@@ -501,7 +579,7 @@ This operation does NOT affect the circuit and can't be used to prove anything a
 
 #### Defined in
 
-[snarky.d.ts:711](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/snarky.d.ts#L711)
+[lib/bool.ts:280](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L280)
 
 ___
 
@@ -523,7 +601,7 @@ Boolean negation.
 
 #### Defined in
 
-[snarky.d.ts:656](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/snarky.d.ts#L656)
+[lib/bool.ts:196](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L196)
 
 ___
 
@@ -546,20 +624,26 @@ Boolean OR operation.
 
 #### Defined in
 
-[snarky.d.ts:666](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/snarky.d.ts#L666)
+[lib/bool.ts:216](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L216)
 
 ___
 
 ### readBytes
 
-▸ `Static` **readBytes**(`bytes`, `offset`): [value: Bool, offset: number]
+▸ `Static` **readBytes**<`N`\>(`bytes`, `offset`): [value: Bool, offset: number]
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `N` | extends `number` |
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `bytes` | `number`[] |
-| `offset` | `number` |
+| `offset` | `NonNegativeInteger`<`N`\> |
 
 #### Returns
 
@@ -567,7 +651,7 @@ ___
 
 #### Defined in
 
-[snarky.d.ts:719](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/snarky.d.ts#L719)
+[lib/bool.ts:303](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L303)
 
 ___
 
@@ -581,7 +665,7 @@ ___
 
 #### Defined in
 
-[snarky.d.ts:723](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/snarky.d.ts#L723)
+[lib/bool.ts:310](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L310)
 
 ___
 
@@ -597,13 +681,13 @@ Returns the size of this type.
 
 #### Defined in
 
-[snarky.d.ts:686](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/snarky.d.ts#L686)
+[lib/bool.ts:287](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L287)
 
 ___
 
 ### toAuxiliary
 
-▸ `Static` **toAuxiliary**(`x?`): []
+▸ `Static` **toAuxiliary**(`_?`): []
 
 Static method to serialize a [Bool](Bool.md) into its auxiliary data.
 
@@ -611,7 +695,7 @@ Static method to serialize a [Bool](Bool.md) into its auxiliary data.
 
 | Name | Type |
 | :------ | :------ |
-| `x?` | [`Bool`](Bool.md) |
+| `_?` | [`Bool`](Bool.md) |
 
 #### Returns
 
@@ -619,19 +703,19 @@ Static method to serialize a [Bool](Bool.md) into its auxiliary data.
 
 #### Defined in
 
-[snarky.d.ts:696](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/snarky.d.ts#L696)
+[lib/bool.ts:254](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L254)
 
 ___
 
 ### toBytes
 
-▸ `Static` **toBytes**(`x`): `number`[]
+▸ `Static` **toBytes**(`b`): `number`[]
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `x` | [`Bool`](Bool.md) |
+| `b` | [`Bool`](Bool.md) |
 
 #### Returns
 
@@ -639,15 +723,13 @@ ___
 
 #### Defined in
 
-[snarky.d.ts:717](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/snarky.d.ts#L717)
+[lib/bool.ts:295](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L295)
 
 ___
 
 ### toField
 
 ▸ `Static` **toField**(`x`): [`Field`](Field.md)
-
-Serializes a [Bool](Bool.md) into an array of [Field](Field.md) elements.
 
 #### Parameters
 
@@ -661,7 +743,7 @@ Serializes a [Bool](Bool.md) into an array of [Field](Field.md) elements.
 
 #### Defined in
 
-[snarky.d.ts:641](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/snarky.d.ts#L641)
+[lib/bool.ts:189](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L189)
 
 ___
 
@@ -683,7 +765,7 @@ Static method to serialize a [Bool](Bool.md) into an array of [Field](Field.md) 
 
 #### Defined in
 
-[snarky.d.ts:691](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/snarky.d.ts#L691)
+[lib/bool.ts:247](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L247)
 
 ___
 
@@ -707,7 +789,7 @@ ___
 
 #### Defined in
 
-[snarky.d.ts:716](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/snarky.d.ts#L716)
+[lib/bool.ts:291](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L291)
 
 ___
 
@@ -716,7 +798,7 @@ ___
 ▸ `Static` **toJSON**(`x`): `boolean`
 
 Serialize a [Bool](Bool.md) to a JSON string.
-This operation does NOT affect the circuit and can't be used to prove anything about the string representation of the Field.
+This operation does _not_ affect the circuit and can't be used to prove anything about the string representation of the Field.
 
 #### Parameters
 
@@ -730,4 +812,4 @@ This operation does NOT affect the circuit and can't be used to prove anything a
 
 #### Defined in
 
-[snarky.d.ts:706](https://github.com/o1-labs/snarkyjs/blob/dcf69e2/src/snarky.d.ts#L706)
+[lib/bool.ts:272](https://github.com/o1-labs/snarkyjs/blob/3ae77a9/src/lib/bool.ts#L272)

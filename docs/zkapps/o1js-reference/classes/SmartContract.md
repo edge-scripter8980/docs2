@@ -10,6 +10,14 @@ class YourSmartContract extends SmartContract {
 }
 ```
 
+## Hierarchy
+
+- `SmartContractBase`
+
+  ↳ **`SmartContract`**
+
+  ↳↳ [`TokenContract`](TokenContract.md)
+
 ## Table of contents
 
 ### Constructors
@@ -73,9 +81,13 @@ class YourSmartContract extends SmartContract {
 | `address` | [`PublicKey`](Types.PublicKey.md) |
 | `tokenId?` | [`Field`](Field.md) |
 
+#### Overrides
+
+SmartContractBase.constructor
+
 #### Defined in
 
-[lib/zkapp.ts:637](https://github.com/o1-labs/o1js/blob/5d8e331/src/lib/zkapp.ts#L637)
+[lib/zkapp.ts:574](https://github.com/o1-labs/o1js/blob/659a59e/src/lib/zkapp.ts#L574)
 
 ## Properties
 
@@ -92,7 +104,7 @@ class YourSmartContract extends SmartContract {
 
 #### Defined in
 
-[lib/zkapp.ts:884](https://github.com/o1-labs/o1js/blob/5d8e331/src/lib/zkapp.ts#L884)
+[lib/zkapp.ts:822](https://github.com/o1-labs/o1js/blob/659a59e/src/lib/zkapp.ts#L822)
 
 ___
 
@@ -102,7 +114,7 @@ ___
 
 #### Defined in
 
-[lib/zkapp.ts:604](https://github.com/o1-labs/o1js/blob/5d8e331/src/lib/zkapp.ts#L604)
+[lib/zkapp.ts:541](https://github.com/o1-labs/o1js/blob/659a59e/src/lib/zkapp.ts#L541)
 
 ___
 
@@ -112,7 +124,7 @@ ___
 
 #### Defined in
 
-[lib/zkapp.ts:601](https://github.com/o1-labs/o1js/blob/5d8e331/src/lib/zkapp.ts#L601)
+[lib/zkapp.ts:538](https://github.com/o1-labs/o1js/blob/659a59e/src/lib/zkapp.ts#L538)
 
 ___
 
@@ -128,7 +140,7 @@ A list of event types that can be emitted using this.emitEvent()`.
 
 #### Defined in
 
-[lib/zkapp.ts:995](https://github.com/o1-labs/o1js/blob/5d8e331/src/lib/zkapp.ts#L995)
+[lib/zkapp.ts:928](https://github.com/o1-labs/o1js/blob/659a59e/src/lib/zkapp.ts#L928)
 
 ___
 
@@ -138,7 +150,7 @@ ___
 
 #### Defined in
 
-[lib/zkapp.ts:602](https://github.com/o1-labs/o1js/blob/5d8e331/src/lib/zkapp.ts#L602)
+[lib/zkapp.ts:539](https://github.com/o1-labs/o1js/blob/659a59e/src/lib/zkapp.ts#L539)
 
 ___
 
@@ -148,7 +160,7 @@ ___
 
 #### Defined in
 
-[lib/zkapp.ts:622](https://github.com/o1-labs/o1js/blob/5d8e331/src/lib/zkapp.ts#L622)
+[lib/zkapp.ts:559](https://github.com/o1-labs/o1js/blob/659a59e/src/lib/zkapp.ts#L559)
 
 ___
 
@@ -158,7 +170,7 @@ ___
 
 #### Defined in
 
-[lib/zkapp.ts:611](https://github.com/o1-labs/o1js/blob/5d8e331/src/lib/zkapp.ts#L611)
+[lib/zkapp.ts:548](https://github.com/o1-labs/o1js/blob/659a59e/src/lib/zkapp.ts#L548)
 
 ___
 
@@ -168,7 +180,7 @@ ___
 
 #### Defined in
 
-[lib/zkapp.ts:610](https://github.com/o1-labs/o1js/blob/5d8e331/src/lib/zkapp.ts#L610)
+[lib/zkapp.ts:547](https://github.com/o1-labs/o1js/blob/659a59e/src/lib/zkapp.ts#L547)
 
 ___
 
@@ -178,7 +190,7 @@ ___
 
 #### Defined in
 
-[lib/zkapp.ts:621](https://github.com/o1-labs/o1js/blob/5d8e331/src/lib/zkapp.ts#L621)
+[lib/zkapp.ts:558](https://github.com/o1-labs/o1js/blob/659a59e/src/lib/zkapp.ts#L558)
 
 ___
 
@@ -195,7 +207,7 @@ ___
 
 #### Defined in
 
-[lib/zkapp.ts:623](https://github.com/o1-labs/o1js/blob/5d8e331/src/lib/zkapp.ts#L623)
+[lib/zkapp.ts:560](https://github.com/o1-labs/o1js/blob/659a59e/src/lib/zkapp.ts#L560)
 
 ## Accessors
 
@@ -211,7 +223,7 @@ Current account of the [SmartContract](SmartContract.md).
 
 #### Defined in
 
-[lib/zkapp.ts:915](https://github.com/o1-labs/o1js/blob/5d8e331/src/lib/zkapp.ts#L915)
+[lib/zkapp.ts:853](https://github.com/o1-labs/o1js/blob/659a59e/src/lib/zkapp.ts#L853)
 
 ___
 
@@ -232,7 +244,7 @@ Balance of this [SmartContract](SmartContract.md).
 
 #### Defined in
 
-[lib/zkapp.ts:989](https://github.com/o1-labs/o1js/blob/5d8e331/src/lib/zkapp.ts#L989)
+[lib/zkapp.ts:922](https://github.com/o1-labs/o1js/blob/659a59e/src/lib/zkapp.ts#L922)
 
 ___
 
@@ -250,7 +262,7 @@ or `assertEquals()` (confusing, because the developer can't know the exact slot 
 
 #### Defined in
 
-[lib/zkapp.ts:929](https://github.com/o1-labs/o1js/blob/5d8e331/src/lib/zkapp.ts#L929)
+[lib/zkapp.ts:867](https://github.com/o1-labs/o1js/blob/659a59e/src/lib/zkapp.ts#L867)
 
 ___
 
@@ -266,7 +278,7 @@ Current network state of the [SmartContract](SmartContract.md).
 
 #### Defined in
 
-[lib/zkapp.ts:921](https://github.com/o1-labs/o1js/blob/5d8e331/src/lib/zkapp.ts#L921)
+[lib/zkapp.ts:859](https://github.com/o1-labs/o1js/blob/659a59e/src/lib/zkapp.ts#L859)
 
 ___
 
@@ -282,7 +294,7 @@ Returns the current [AccountUpdate](AccountUpdate.md) associated to this [SmartC
 
 #### Defined in
 
-[lib/zkapp.ts:841](https://github.com/o1-labs/o1js/blob/5d8e331/src/lib/zkapp.ts#L841)
+[lib/zkapp.ts:779](https://github.com/o1-labs/o1js/blob/659a59e/src/lib/zkapp.ts#L779)
 
 ___
 
@@ -303,15 +315,13 @@ A malicious prover could use any other public key without affecting the validity
 
 #### Defined in
 
-[lib/zkapp.ts:894](https://github.com/o1-labs/o1js/blob/5d8e331/src/lib/zkapp.ts#L894)
+[lib/zkapp.ts:832](https://github.com/o1-labs/o1js/blob/659a59e/src/lib/zkapp.ts#L832)
 
 ___
 
 ### token
 
 • `get` **token**(): `Object`
-
-Token of the [SmartContract](SmartContract.md).
 
 #### Returns
 
@@ -326,9 +336,16 @@ Token of the [SmartContract](SmartContract.md).
 | `mint` | (`__namedParameters`: \{ `address`: [`PublicKey`](Types.PublicKey.md) \| [`AccountUpdate`](AccountUpdate.md) \| [`SmartContract`](SmartContract.md) ; `amount`: `number` \| `bigint` \| [`UInt64`](UInt64.md)  }) => [`AccountUpdate`](AccountUpdate.md) |
 | `send` | (`__namedParameters`: \{ `amount`: `number` \| `bigint` \| [`UInt64`](UInt64.md) ; `from`: [`PublicKey`](Types.PublicKey.md) \| [`AccountUpdate`](AccountUpdate.md) \| [`SmartContract`](SmartContract.md) ; `to`: [`PublicKey`](Types.PublicKey.md) \| [`AccountUpdate`](AccountUpdate.md) \| [`SmartContract`](SmartContract.md)  }) => [`AccountUpdate`](AccountUpdate.md) |
 
+**`Deprecated`**
+
+`SmartContract.token` will be removed, and token methods will only be available on `TokenContract.internal`.
+Instead of `SmartContract.token.id`, use `TokenContract.deriveTokenId()`.
+
+For security reasons, it is recommended to use [TokenContract](TokenContract.md) as the base contract for all tokens.
+
 #### Defined in
 
-[lib/zkapp.ts:935](https://github.com/o1-labs/o1js/blob/5d8e331/src/lib/zkapp.ts#L935)
+[lib/zkapp.ts:877](https://github.com/o1-labs/o1js/blob/659a59e/src/lib/zkapp.ts#L877)
 
 ___
 
@@ -350,47 +367,47 @@ use `this.account.tokenSymbol`
 
 #### Defined in
 
-[lib/zkapp.ts:983](https://github.com/o1-labs/o1js/blob/5d8e331/src/lib/zkapp.ts#L983)
+[lib/zkapp.ts:916](https://github.com/o1-labs/o1js/blob/659a59e/src/lib/zkapp.ts#L916)
 
 ## Methods
 
 ### approve
 
-▸ **approve**(`updateOrCallback`, `layout?`): [`AccountUpdate`](AccountUpdate.md)
+▸ **approve**(`update`): `void`
 
-Approve an account update or callback. This will include the account update in the zkApp's public input,
-which means it allows you to read and use its content in a proof, make assertions about it, and modify it.
-
-If this is called with a callback as the first parameter, it will first extract the account update produced by that callback.
-The extracted account update is returned.
+Approve an account update or tree / forest of updates. Doing this means you include the account update in the zkApp's public input,
+which allows you to read and use its content in a proof, make assertions about it, and modify it.
 
 ```ts
-\@method myApprovingMethod(callback: Callback) {
-  let approvedUpdate = this.approve(callback);
+`@method` myApprovingMethod(update: AccountUpdate) {
+  this.approve(update);
+
+  // read balance on the account (for example)
+  let balance = update.account.balance.getAndRequireEquals();
 }
 ```
 
 Under the hood, "approving" just means that the account update is made a child of the zkApp in the
-tree of account updates that forms the transaction.
-The second parameter `layout` allows you to also make assertions about the approved update's _own_ children,
-by specifying a certain expected layout of children. See [Layout](AccountUpdate.md#layout).
+tree of account updates that forms the transaction. Similarly, if you pass in an [AccountUpdateTree](AccountUpdateTree.md),
+the entire tree will become a subtree of the zkApp's account update.
+
+Passing in a forest is a bit different, because it means you set the entire children of the zkApp's account update
+at once. `approve()` will fail if the zkApp's account update already has children, to prevent you from accidentally
+excluding important information from the public input.
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `updateOrCallback` | [`AccountUpdate`](AccountUpdate.md) \| `Callback`\<`any`\> |
-| `layout?` | `AccountUpdatesLayout` |
+| `update` | [`AccountUpdate`](AccountUpdate.md) \| [`AccountUpdateTree`](AccountUpdateTree.md) \| [`AccountUpdateForest`](AccountUpdateForest.md) |
 
 #### Returns
 
-[`AccountUpdate`](AccountUpdate.md)
-
-The account update that was approved (needed when passing in a Callback)
+`void`
 
 #### Defined in
 
-[lib/zkapp.ts:961](https://github.com/o1-labs/o1js/blob/5d8e331/src/lib/zkapp.ts#L961)
+[lib/zkapp.ts:902](https://github.com/o1-labs/o1js/blob/659a59e/src/lib/zkapp.ts#L902)
 
 ___
 
@@ -424,7 +441,7 @@ tx.sign([senderKey, zkAppKey]);
 
 #### Defined in
 
-[lib/zkapp.ts:725](https://github.com/o1-labs/o1js/blob/5d8e331/src/lib/zkapp.ts#L725)
+[lib/zkapp.ts:663](https://github.com/o1-labs/o1js/blob/659a59e/src/lib/zkapp.ts#L663)
 
 ___
 
@@ -453,7 +470,7 @@ Emits an event. Events will be emitted as a part of the transaction and can be c
 
 #### Defined in
 
-[lib/zkapp.ts:1001](https://github.com/o1-labs/o1js/blob/5d8e331/src/lib/zkapp.ts#L1001)
+[lib/zkapp.ts:934](https://github.com/o1-labs/o1js/blob/659a59e/src/lib/zkapp.ts#L934)
 
 ___
 
@@ -493,7 +510,7 @@ console.log(events);
 
 #### Defined in
 
-[lib/zkapp.ts:1047](https://github.com/o1-labs/o1js/blob/5d8e331/src/lib/zkapp.ts#L1047)
+[lib/zkapp.ts:980](https://github.com/o1-labs/o1js/blob/659a59e/src/lib/zkapp.ts#L980)
 
 ___
 
@@ -519,7 +536,7 @@ class MyContract extends SmartContract {
 
 #### Defined in
 
-[lib/zkapp.ts:796](https://github.com/o1-labs/o1js/blob/5d8e331/src/lib/zkapp.ts#L796)
+[lib/zkapp.ts:734](https://github.com/o1-labs/o1js/blob/659a59e/src/lib/zkapp.ts#L734)
 
 ___
 
@@ -541,7 +558,7 @@ Same as `SmartContract.self` but explicitly creates a new [AccountUpdate](Accoun
 
 #### Defined in
 
-[lib/zkapp.ts:876](https://github.com/o1-labs/o1js/blob/5d8e331/src/lib/zkapp.ts#L876)
+[lib/zkapp.ts:814](https://github.com/o1-labs/o1js/blob/659a59e/src/lib/zkapp.ts#L814)
 
 ___
 
@@ -565,7 +582,7 @@ with the only difference being that quick mock proofs are filled in instead of r
 
 #### Defined in
 
-[lib/zkapp.ts:817](https://github.com/o1-labs/o1js/blob/5d8e331/src/lib/zkapp.ts#L817)
+[lib/zkapp.ts:755](https://github.com/o1-labs/o1js/blob/659a59e/src/lib/zkapp.ts#L755)
 
 ___
 
@@ -587,7 +604,7 @@ ___
 
 #### Defined in
 
-[lib/zkapp.ts:973](https://github.com/o1-labs/o1js/blob/5d8e331/src/lib/zkapp.ts#L973)
+[lib/zkapp.ts:906](https://github.com/o1-labs/o1js/blob/659a59e/src/lib/zkapp.ts#L906)
 
 ___
 
@@ -611,7 +628,7 @@ use `this.account.permissions.set()`
 
 #### Defined in
 
-[lib/zkapp.ts:1227](https://github.com/o1-labs/o1js/blob/5d8e331/src/lib/zkapp.ts#L1227)
+[lib/zkapp.ts:1161](https://github.com/o1-labs/o1js/blob/659a59e/src/lib/zkapp.ts#L1161)
 
 ___
 
@@ -642,7 +659,7 @@ use `this.account.<field>.set()`
 
 #### Defined in
 
-[lib/zkapp.ts:1220](https://github.com/o1-labs/o1js/blob/5d8e331/src/lib/zkapp.ts#L1220)
+[lib/zkapp.ts:1154](https://github.com/o1-labs/o1js/blob/659a59e/src/lib/zkapp.ts#L1154)
 
 ___
 
@@ -666,7 +683,7 @@ ___
 
 #### Defined in
 
-[lib/zkapp.ts:823](https://github.com/o1-labs/o1js/blob/5d8e331/src/lib/zkapp.ts#L823)
+[lib/zkapp.ts:761](https://github.com/o1-labs/o1js/blob/659a59e/src/lib/zkapp.ts#L761)
 
 ___
 
@@ -687,7 +704,7 @@ authorization flow.
 
 #### Defined in
 
-[lib/zkapp.ts:834](https://github.com/o1-labs/o1js/blob/5d8e331/src/lib/zkapp.ts#L834)
+[lib/zkapp.ts:772](https://github.com/o1-labs/o1js/blob/659a59e/src/lib/zkapp.ts#L772)
 
 ___
 
@@ -703,13 +720,13 @@ typeof `__class`
 
 #### Defined in
 
-[lib/zkapp.ts:628](https://github.com/o1-labs/o1js/blob/5d8e331/src/lib/zkapp.ts#L628)
+[lib/zkapp.ts:565](https://github.com/o1-labs/o1js/blob/659a59e/src/lib/zkapp.ts#L565)
 
 ___
 
 ### analyzeMethods
 
-▸ `Static` **analyzeMethods**(): `Record`\<`string`, \{ `actions`: `number` ; `digest`: `string` ; `gates`: [`Gate`](../modules.md#gate)[] ; `hasReturn`: `boolean` ; `rows`: `number`  }\>
+▸ `Static` **analyzeMethods**(`«destructured»?`): `Record`\<`string`, \{ `actions`: `number` ; `digest`: `string` ; `gates`: [`Gate`](../modules.md#gate)[] ; `hasReturn`: `boolean` ; `rows`: `number`  }\>
 
 This function is run internally before compiling a smart contract, to collect metadata about what each of your
 smart contract methods does.
@@ -722,6 +739,13 @@ which is a good indicator for circuit size and the time it will take to create p
 To inspect the created circuit in detail, you can look at the returned `gates`.
 
 Note: If this function was already called before, it will short-circuit and just return the metadata collected the first time.
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `«destructured»` | `Object` |
+| › `printSummary` | `undefined` \| `boolean` |
 
 #### Returns
 
@@ -736,7 +760,7 @@ an object, keyed by method name, each entry containing:
 
 #### Defined in
 
-[lib/zkapp.ts:1167](https://github.com/o1-labs/o1js/blob/5d8e331/src/lib/zkapp.ts#L1167)
+[lib/zkapp.ts:1100](https://github.com/o1-labs/o1js/blob/659a59e/src/lib/zkapp.ts#L1100)
 
 ___
 
@@ -771,7 +795,7 @@ up to several minutes if your circuit is large or your hardware is not optimal f
 
 #### Defined in
 
-[lib/zkapp.ts:664](https://github.com/o1-labs/o1js/blob/5d8e331/src/lib/zkapp.ts#L664)
+[lib/zkapp.ts:602](https://github.com/o1-labs/o1js/blob/659a59e/src/lib/zkapp.ts#L602)
 
 ___
 
@@ -791,7 +815,7 @@ the digest, as a hex string
 
 #### Defined in
 
-[lib/zkapp.ts:705](https://github.com/o1-labs/o1js/blob/5d8e331/src/lib/zkapp.ts#L705)
+[lib/zkapp.ts:643](https://github.com/o1-labs/o1js/blob/659a59e/src/lib/zkapp.ts#L643)
 
 ___
 
@@ -811,4 +835,4 @@ ___
 
 #### Defined in
 
-[lib/zkapp.ts:1141](https://github.com/o1-labs/o1js/blob/5d8e331/src/lib/zkapp.ts#L1141)
+[lib/zkapp.ts:1074](https://github.com/o1-labs/o1js/blob/659a59e/src/lib/zkapp.ts#L1074)
